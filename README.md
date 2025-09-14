@@ -3,8 +3,7 @@
 ## Challenge Overview
 **Category:** Web  
 **Difficulty:** Beginner  
-**Points:** 100  
-**Author:** CTF Organizer  
+
 
 This challenge tests your ability to intercept HTTP requests, analyze response headers, and decode Base64 encoded data to find a hidden flag.
 
